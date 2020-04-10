@@ -16,5 +16,12 @@ He primary use his keyboard and somethings his trackpad. He use the keyboard wit
 
 These things have to be in mind for designing a app. 
 
+## concept ideas 
+
+* sinds he is a nerd i was thinking a more retro look like a (digital klok for the time input). 
+* he loves metal music so it would be fun to make a datepicker that can select a go metal concert. It can also be a skin for the app.
+
+
+
 
 
