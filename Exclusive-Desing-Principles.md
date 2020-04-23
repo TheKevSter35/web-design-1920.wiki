@@ -2,6 +2,7 @@
 
 In the [Introduction of ](https://github.com/TheKevSter35/web-design-1920/wiki/The-introduction-of-Marijn-Meijles) we know that he use his computer different than we do. He use his keyboard with his left hand en the trackpad with his thumb. 
 
+![2019-macbook-pro-13-inch-100799410-large](https://user-images.githubusercontent.com/43183768/80096457-e0ee5f00-8569-11ea-83f2-68a52e3f145b.png)
 
 Thanks to Vasillis he visit Marijn to help us with testing because we had to work remotely. Also we can see how he use the prototypes which is very important.  
 
