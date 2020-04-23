@@ -13,7 +13,7 @@ He travels a lot by train, and he must indicate in advance which train he wants 
 
 ## Navigate
 
-He primary use his keyboard and sometimes his trackpad. He use the keyboard with is left hand and with his thumb the trackpad. He never use the tab button. he also use the sticky keys function from apple to use 2 buttons. Typing a word is really possible but it takes alot of time. 
+He primary use his keyboard and sometimes his trackpad. He use the keyboard with is left hand and with his thumb the trackpad. He never use the tab button. he also use the sticky keys function from apple to use 2 buttons. Typing a word is possible but it takes alot of time. 
 
 These things have to be in mind for designing a app. 
 
