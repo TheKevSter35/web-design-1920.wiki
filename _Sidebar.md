@@ -18,4 +18,4 @@
 
 ### Conclusie
 
-[Principles](https://github.com/TheKevSter35/web-design-1920/wiki/Principles)
+[Conclusie](https://github.com/TheKevSter35/web-design-1920/wiki/Conclusie)
