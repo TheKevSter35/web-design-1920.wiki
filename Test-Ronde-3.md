@@ -5,7 +5,7 @@ For the third and last test round i tested the form if he likes the styling and 
 
 He really likes the background!!!!. I Changed the remapping buttons with the arrow keys based on last test. It works good only in the text input you can not go back a letter. And off course he try to break the form he succeeds. 
 
-After he submits the form he will get a Custom Metal ticket. Had i really likes it (It is really cool). If it can be printed than it is used like a real ticket.
+After he submits the form he will get a Custom Metal ticket. Had i really likes it (" It is really cool "). If it can be printed than it is used like a real ticket.
 
 <img width="178" alt="64537157831baf5d8736d6a24550c02e" src="https://user-images.githubusercontent.com/43183768/80072627-cc4c9f80-8546-11ea-92f0-6945ac69aecb.png">
 
