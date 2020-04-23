@@ -14,7 +14,7 @@
 
 ### Principles
 
-[Principles](https://github.com/TheKevSter35/web-design-1920/wiki/Principles)
+[Principles](https://github.com/TheKevSter35/web-design-1920/wiki/Exclusive-Design-Principles)
 
 ### Conclusie
 
