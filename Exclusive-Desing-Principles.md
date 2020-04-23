@@ -1,6 +1,9 @@
 ## Study situation
 
-In the [Introduction of ](https://github.com/TheKevSter35/web-design-1920/wiki/The-introduction-of-Marijn-Meijles) we know that he use his computer different than we do. He use his keyboard with his left hand en the trackpad with his thumb. Thanks to Vasillis he visit Marijn to help us with testing because we had to work remotely. Also we can see how he use the prototypes which is very important.  
+In the [Introduction of ](https://github.com/TheKevSter35/web-design-1920/wiki/The-introduction-of-Marijn-Meijles) we know that he use his computer different than we do. He use his keyboard with his left hand en the trackpad with his thumb. 
+
+
+Thanks to Vasillis he visit Marijn to help us with testing because we had to work remotely. Also we can see how he use the prototypes which is very important.  
 
 
 ## Ignore conventions
