@@ -14,3 +14,5 @@ The default datepicker is difficult to use for marijn. He can use it but it take
 ## Prioritise identity / Add nonsense
 
 Marijn loves metal music (Just like me) and visit some concerts/festivals. That is amazing i wanna make something with that so i had the idea that you get a ticket for you travel in a metal like style. For the [Thrid test](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-3) his reaction was amazing to see he really loved it a unique (Metal) travel ticket for him. 
+
+<img width="178" alt="64537157831baf5d8736d6a24550c02e" src="https://user-images.githubusercontent.com/43183768/80072627-cc4c9f80-8546-11ea-92f0-6945ac69aecb.png">
