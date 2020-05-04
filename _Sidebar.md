@@ -5,8 +5,8 @@
 ### Meeting
 [The introduction of Marijn-Meijles](https://github.com/TheKevSter35/web-design-1920/wiki/The-introduction-of-Marijn-Meijles)
 
-### Test rondes
-[Test ronde 1](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-1)
+### Test Rondes
+[Test Ronde 1](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-1)
 
 [Test Ronde 2](https://github.com/TheKevSter35/web-design-1920/wiki/Test-round-2)
 
