@@ -16,6 +16,10 @@
 
 [Principles](https://github.com/TheKevSter35/web-design-1920/wiki/Exclusive-Design-Principles)
 
+### User Scenario
+
+[User Scenario](https://github.com/TheKevSter35/web-design-1920/wiki/User-Scenario)
+
 ### Conclusie
 
 [Conclusie](https://github.com/TheKevSter35/web-design-1920/wiki/Conclusie)
