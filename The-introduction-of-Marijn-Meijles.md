@@ -9,7 +9,7 @@ Marijn is a programmer. Just like us. He is also a nerd. and finally he's a meta
 
 ## The challenge
 
-He travels a lot by train, and he must indicate in advance which train he wants to take so that there is someone to help him with his wheelchair. Date pickers are generally glistening, and not designed for someone who relies on their keyboard?
+He travels a lot by train, and he must indicate in advance which train he wants to take so that there is someone to help him with his wheelchair. Date pickers are generally glistening, and not designed for someone who relies on their keyboard.
 
 ## Navigate
 
